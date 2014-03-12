@@ -31,7 +31,7 @@ Following packages provide company-mode support through third-party back-ends, o
 * [ac-js2][8]
 * [jquery-doc.el][14]
 
-#### Ocaml
+#### OCaml
 
 * [company-ocp-index][9]
 
