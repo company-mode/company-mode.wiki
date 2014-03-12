@@ -1,46 +1,50 @@
-## C# 
+Following packages provide company-mode support throw third party back-ends
+
+#### C# 
 
 * [omnisharp-emacs][1]
 
-## Clojure
+#### Clojure
 
 * [company-cider][2]
 
-## Common lisp
+#### Common lisp
 
 * [slime-company][3]
 
-## Go
+#### Go
 
 * [gocode][4]
 
-## Interactive shell
+#### Interactive shell
 
 * [readline-complete.el][5]
 
-## Java
+#### Java
 
 * [emacs-eclim][6]
 
-## JavaScript
+#### JavaScript
 
 * [company-tern][7]
 * [ac-js2][8]
+* [jquery-doc.el][14]
 
-## Ocaml
+#### Ocaml
 
 * [company-ocp-index][9]
 
-## Python
+#### Python
 
 * [company-jedi][10]
+* [company-inf-python][15]
 
-## Ruby
+#### Ruby
 
 * [robe][11]
 * [company-inf-ruby][12]
 
-## Scheme
+#### Scheme
 
 * [geiser][13]
 
@@ -57,3 +61,5 @@
 [11]: https://github.com/dgutov/robe
 [12]: https://github.com/company-mode/company-inf-ruby
 [13]: https://github.com/jaor/geiser
+[14]: https://github.com/ananthakumaran/jquery-doc.el
+[15]: https://github.com/proofit404/company-inf-python
