@@ -1,4 +1,4 @@
-Following packages provide company-mode support throw third party back-ends
+Following packages provide company-mode support through third-party back-ends, or by including extra properties in the return value of their `completion-at-point-functions` element, which are consumed via `company-capf`.
 
 #### C# 
 
@@ -6,9 +6,10 @@ Following packages provide company-mode support throw third party back-ends
 
 #### Clojure
 
+* [cider](https://github.com/clojure-emacs/cider)
 * [company-cider][2]
 
-#### Common lisp
+#### Common Lisp
 
 * [slime-company][3]
 
