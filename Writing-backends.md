@@ -27,8 +27,9 @@ This backend will complete after `.` or `->`, using `company-advanced-keywords` 
 
 (defun company-advanced--make-candidate (candidate)
   (let* ((text (copy-sequence (car candidate)))
-         (meta (copy-sequence (cdar candidate))))
-    (put-text-property 0 1 'meta meta text)))
+         (meta (copy-sequence (cadr candidate))))
+    (put-text-property 0 1 'meta meta text)
+    text))
 
 (defun company-advanced--candidates (prefix)
   (let* ((results (--filter (s-starts-with? prefix (car it)) company-advanced-keywords)))
@@ -40,10 +41,9 @@ This backend will complete after `.` or `->`, using `company-advanced-keywords` 
 (defun company-advanced--annotate (candidate)
   (format "%s full signature: %s" candidate (company-advanced--meta candidate)))
 
-(defun company-advanced-backend (command &optional arg &rest ignored)
+(defun company-advanced(command &optional arg &rest ignored)
   (interactive (list 'interactive))
   (case command
-    (interactive (company-begin-backend 'company-my-backend))
     (prefix (company-grab-symbol-cons "\\.\\|->" 2))
     (candidates (company-advanced--candidates arg))
     (annotate (company-advanced--annotate arg))
