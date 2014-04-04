@@ -1,5 +1,3 @@
-# Writing backends
-
 This page is about writing backends 
 
 ## Simple example
