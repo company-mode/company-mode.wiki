@@ -1,6 +1,6 @@
 This page is about writing backends 
 
-## Simple example
+### Simple example
 
 This backend will propose `foobar foobaz foobarbaz` whenever you type `foo`.
 
@@ -16,7 +16,7 @@ This backend will propose `foobar foobaz foobarbaz` whenever you type `foo`.
     (meta (format "This value is named %s" arg))))
 ```
 
-## Advanced example
+### Advanced example
 
 This backend will complete after `.` or `->`, using `company-advanced-keywords` to generate `meta` & `annotate` strings. Note the trick of using `put-text-property` to differentiate between various overloads.
 
