@@ -37,7 +37,7 @@ This backend will complete after `.` or `->`, using `company-advanced-keywords` 
   (get-text-property 0 'meta candidate))
 
 (defun company-advanced--annotate (candidate)
-  (format "%s full signature: %s" candidate (company-advanced--meta candidate)))
+  (format "%s full signature: %s" (substring-no-properties candidate) (company-advanced--meta candidate)))
 
 (defun company-advanced(command &optional arg &rest ignored)
   (interactive (list 'interactive))
