@@ -30,7 +30,7 @@ Tips:
   '(("foo" "overload 1") ("foo" "overload 2") ("bar" "method 1")))
 
 (defun company-advanced--make-candidate (candidate)
-  (let ((text (copy-sequence (car candidate)))
+  (let ((text (car candidate))
         (meta (cadr candidate)))
     (propertize text 'meta meta)))
 
