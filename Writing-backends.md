@@ -21,7 +21,7 @@ This backend will propose `foobar foobaz foobarbaz` whenever you type `foo`.
 This backend will complete after `.` or `->`, using `company-advanced-keywords` to generate `meta` & `annotate` strings. Note the trick of using `put-text-property` to differentiate between various overloads inside `company-advanced--meta`.
 
 ``` scheme
-(defvar company-advanced-keywords '(("foo" "foo overload 1") ("foo" "foo overload 2") ("bar" "bar method 1")))
+(defvar company-advanced-keywords '(("foo" "overload 1") ("foo" "overload 2") ("bar" "method 1")))
 
 (defun company-advanced--make-candidate (candidate)
   (let* ((text (copy-sequence (car candidate)))
@@ -34,16 +34,16 @@ This backend will complete after `.` or `->`, using `company-advanced-keywords` 
     (-map 'company-advanced--make-candidate results)))
 
 (defun company-advanced--meta (candidate)
-  (get-text-property 0 'meta candidate))
+  (format "This will use %s of %s" (get-text-property 0 'meta candidate) (substring-no-properties candidate)))
 
-(defun company-advanced--annotate (candidate)
-  (format "%s full signature: %s" (substring-no-properties candidate) (company-advanced--meta candidate)))
+(defun company-advanced--annotation (candidate)
+  (format " (%s" (get-text-property 0 'meta candidate)))
 
 (defun company-advanced(command &optional arg &rest ignored)
   (interactive (list 'interactive))
   (case command
     (prefix (company-grab-symbol-cons "\\.\\|->" 2))
     (candidates (company-advanced--candidates arg))
-    (annotate (company-advanced--annotate arg))
+    (annotation (company-advanced--annotation arg))
     (meta (company-advanced--meta arg))))
 ```
