@@ -26,27 +26,33 @@ Tips:
 * Using `put-text-property` can be used to to differentiate between various overloads that should still complete to the same text, like inside `company-advanced--annotation`.
 
 ``` scheme
-(defvar company-advanced-keywords '(("foo" "overload 1") ("foo" "overload 2") ("bar" "method 1")))
+(defvar company-advanced-keywords
+  '(("foo" "overload 1") ("foo" "overload 2") ("bar" "method 1")))
 
 (defun company-advanced--make-candidate (candidate)
-  (let* ((text (copy-sequence (car candidate)))
-         (meta (copy-sequence (cadr candidate))))
-    (put-text-property 0 1 'meta meta text)
-    text))
+  (let ((text (copy-sequence (car candidate)))
+        (meta (cadr candidate)))
+    (propertize text 'meta meta)))
 
 (defun company-advanced--candidates (prefix)
-  (let* ((results (--filter (s-starts-with? prefix (car it)) company-advanced-keywords)))
-    (-map 'company-advanced--make-candidate results)))
+  (let (res)
+    (dolist (item company-advanced-keywords)
+      (when (string-prefix-p prefix (car item))
+        (push (company-advanced--make-candidate item) res)))
+    res))
 
 (defun company-advanced--meta (candidate)
-  (format "This will use %s of %s" (get-text-property 0 'meta candidate) (substring-no-properties candidate)))
+  (format "This will use %s of %s"
+          (get-text-property 0 'meta candidate)
+          (substring-no-properties candidate)))
 
 (defun company-advanced--annotation (candidate)
-  (format " (%s" (get-text-property 0 'meta candidate)))
+  (format " (%s)" (get-text-property 0 'meta candidate)))
 
-(defun company-advanced(command &optional arg &rest ignored)
+(defun company-advanced (command &optional arg &rest ignored)
   (interactive (list 'interactive))
   (case command
+    (interactive (company-begin-backend 'company-advanced))
     (prefix (company-grab-symbol-cons "\\.\\|->" 2))
     (candidates (company-advanced--candidates arg))
     (annotation (company-advanced--annotation arg))
