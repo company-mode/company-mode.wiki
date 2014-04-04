@@ -2,7 +2,7 @@ This page is about writing backends
 
 ### Simple example
 
-This backend will propose `foobar foobaz foobarbaz` whenever you type `foo`.
+This backend will suggest `foobar foobaz foobarbaz` whenever you type `foo`.
 
 ``` scheme
 (defun company-simple-backend (command &optional arg &rest ignored)
@@ -23,7 +23,7 @@ This backend will complete after `.` or `->`, using `company-advanced-keywords` 
 Tips: 
 
 * Using `company-grab-symbol-cons` simplifies writing the `prefix` part.
-* Using `put-text-property` can be used to to differentiate between various overloads that should still complete to the same text, like inside `company-advanced--annotation`.
+* Using `propertize` or `put-text-property`, you can differentiate between various overloads that should still complete to the same text, like `company-advanced--annotation` does.
 
 ``` scheme
 (defvar company-advanced-keywords
