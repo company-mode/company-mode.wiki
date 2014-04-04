@@ -18,7 +18,12 @@ This backend will propose `foobar foobaz foobarbaz` whenever you type `foo`.
 
 ### Advanced example
 
-This backend will complete after `.` or `->`, using `company-advanced-keywords` to generate `meta` & `annotate` strings. To understand what `annotation` or `meta` does, read the docstring of the variable `company-backends`. Note the trick of using `put-text-property` to differentiate between various overloads inside `company-advanced--annotation`.
+This backend will complete after `.` or `->`, using `company-advanced-keywords` to generate `meta` & `annotate` strings. To understand what `annotation` or `meta` does, read the docstring of the variable `company-backends`. 
+
+Tips: 
+
+* Using `company-grab-symbol-cons` simplifies writing the `prefix` part.
+* Using `put-text-property` can be used to to differentiate between various overloads that should still complete to the same text, like inside `company-advanced--annotation`.
 
 ``` scheme
 (defvar company-advanced-keywords '(("foo" "overload 1") ("foo" "overload 2") ("bar" "method 1")))
