@@ -6,7 +6,7 @@ Following packages provide company-mode support through third-party back-ends, o
 
 #### Clojure
 
-* [cider](https://github.com/clojure-emacs/cider)
+* [cider][16]
 * [company-cider][2]
 
 #### Common Lisp
@@ -34,6 +34,10 @@ Following packages provide company-mode support through third-party back-ends, o
 #### OCaml
 
 * [company-ocp-index][9]
+
+#### PHP
+
+* [php-extras][17]
 
 #### Python
 
@@ -64,3 +68,5 @@ Following packages provide company-mode support through third-party back-ends, o
 [13]: https://github.com/jaor/geiser
 [14]: https://github.com/ananthakumaran/jquery-doc.el
 [15]: https://github.com/proofit404/company-inf-python
+[16]: https://github.com/clojure-emacs/cider
+[17]: https://github.com/arnested/php-extras
