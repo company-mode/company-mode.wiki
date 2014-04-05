@@ -33,6 +33,7 @@ Following packages provide company-mode support through third-party back-ends, o
 
 #### OCaml
 
+* [ocp-index][18]
 * [company-ocp-index][9]
 
 #### PHP
@@ -70,3 +71,4 @@ Following packages provide company-mode support through third-party back-ends, o
 [15]: https://github.com/proofit404/company-inf-python
 [16]: https://github.com/clojure-emacs/cider
 [17]: https://github.com/arnested/php-extras
+[18]: https://github.com/OCamlPro/ocp-index
