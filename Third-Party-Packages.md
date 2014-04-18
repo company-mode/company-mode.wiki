@@ -46,7 +46,7 @@ Following packages provide company-mode support through third-party back-ends, o
 
 #### Python
 
-* [company-jedi][10]
+* [anaconda-mode][10]
 * [company-inf-python][15]
 
 #### Ruby
@@ -67,7 +67,7 @@ Following packages provide company-mode support through third-party back-ends, o
 [7]: https://github.com/proofit404/company-tern
 [8]: https://github.com/ScottyB/ac-js2
 [9]: https://github.com/nojb/company-ocp-index
-[10]: https://github.com/proofit404/company-jedi
+[10]: https://github.com/proofit404/anaconda-mode
 [11]: https://github.com/dgutov/robe
 [12]: https://github.com/company-mode/company-inf-ruby
 [13]: https://github.com/jaor/geiser
