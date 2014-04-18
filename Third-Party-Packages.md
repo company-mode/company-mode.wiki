@@ -1,5 +1,9 @@
 Following packages provide company-mode support through third-party back-ends, or by including extra properties in the return value of their `completion-at-point-functions` function, which are consumed via `company-capf`.
 
+#### C/C++
+
+* [rtags][19]
+
 #### C# 
 
 * [omnisharp-emacs][1]
@@ -72,3 +76,4 @@ Following packages provide company-mode support through third-party back-ends, o
 [16]: https://github.com/clojure-emacs/cider
 [17]: https://github.com/arnested/php-extras
 [18]: https://github.com/OCamlPro/ocp-index
+[19]: https://github.com/Andersbakken/rtags
