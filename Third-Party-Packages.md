@@ -3,6 +3,7 @@ Following packages provide company-mode support through third-party back-ends, o
 #### C/C++
 
 * [rtags][19]
+* [company-irony][20]
 
 #### C# 
 
@@ -77,3 +78,4 @@ Following packages provide company-mode support through third-party back-ends, o
 [17]: https://github.com/arnested/php-extras
 [18]: https://github.com/OCamlPro/ocp-index
 [19]: https://github.com/Andersbakken/rtags
+[20]: https://github.com/Sarcasm/company-irony
