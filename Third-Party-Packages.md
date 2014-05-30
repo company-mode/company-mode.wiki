@@ -4,6 +4,7 @@ Following packages provide company-mode support through third-party back-ends, o
 
 * [rtags][19]
 * [company-irony][20]
+* [company-c-headers][21]
 
 #### C# 
 
@@ -79,3 +80,4 @@ Following packages provide company-mode support through third-party back-ends, o
 [18]: https://github.com/OCamlPro/ocp-index
 [19]: https://github.com/Andersbakken/rtags
 [20]: https://github.com/Sarcasm/company-irony
+[21]: https://github.com/randomphrase/company-c-headers
