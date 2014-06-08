@@ -23,6 +23,10 @@ Following packages provide company-mode support through third-party back-ends, o
 
 * [gocode][4]
 
+#### Haskell
+
+* [company-ghc][22]
+
 #### Interactive shell
 
 * [readline-complete.el][5]
@@ -81,3 +85,4 @@ Following packages provide company-mode support through third-party back-ends, o
 [19]: https://github.com/Andersbakken/rtags
 [20]: https://github.com/Sarcasm/company-irony
 [21]: https://github.com/randomphrase/company-c-headers
+[22]: https://github.com/iquiw/company-ghc
