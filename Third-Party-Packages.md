@@ -41,6 +41,10 @@ Following packages provide company-mode support through third-party back-ends, o
 * [ac-js2][8]
 * [jquery-doc.el][14]
 
+#### LaTeX
+
+* [company-auctex][23]
+
 #### OCaml
 
 * [ocp-index][18]
@@ -86,3 +90,4 @@ Following packages provide company-mode support through third-party back-ends, o
 [20]: https://github.com/Sarcasm/company-irony
 [21]: https://github.com/randomphrase/company-c-headers
 [22]: https://github.com/iquiw/company-ghc
+[23]: https://github.com/alexeyr/company-auctex/
