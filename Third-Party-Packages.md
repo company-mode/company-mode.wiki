@@ -5,6 +5,7 @@ Following packages provide company-mode support through third-party back-ends, o
 * [rtags][19]
 * [company-irony][20]
 * [company-c-headers][21]
+* [emacs-ycmd][24]
 
 #### C# 
 
@@ -91,3 +92,4 @@ Following packages provide company-mode support through third-party back-ends, o
 [21]: https://github.com/randomphrase/company-c-headers
 [22]: https://github.com/iquiw/company-ghc
 [23]: https://github.com/alexeyr/company-auctex/
+[24]: https://github.com/abingham/emacs-ycmd
