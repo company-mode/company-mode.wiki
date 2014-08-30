@@ -58,7 +58,6 @@ Following packages provide company-mode support through third-party back-ends, o
 #### Python
 
 * [anaconda-mode][10]
-* [company-inf-python][15]
 
 #### Ruby
 
@@ -83,7 +82,6 @@ Following packages provide company-mode support through third-party back-ends, o
 [12]: https://github.com/company-mode/company-inf-ruby
 [13]: https://github.com/jaor/geiser
 [14]: https://github.com/ananthakumaran/jquery-doc.el
-[15]: https://github.com/proofit404/company-inf-python
 [16]: https://github.com/clojure-emacs/cider
 [17]: https://github.com/arnested/php-extras
 [18]: https://github.com/OCamlPro/ocp-index
