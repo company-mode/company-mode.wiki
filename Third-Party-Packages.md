@@ -67,6 +67,7 @@ Following packages provide company-mode support through third-party back-ends, o
 #### Scheme
 
 * [geiser][13]
+* [racket-mode][25]
 
 [1]: https://github.com/sp3ctum/omnisharp-emacs
 [2]: https://github.com/clojure-emacs/company-cider
@@ -91,3 +92,4 @@ Following packages provide company-mode support through third-party back-ends, o
 [22]: https://github.com/iquiw/company-ghc
 [23]: https://github.com/alexeyr/company-auctex/
 [24]: https://github.com/abingham/emacs-ycmd
+[25]: https://github.com/greghendershott/racket-mode
