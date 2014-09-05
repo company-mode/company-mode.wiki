@@ -1,0 +1,95 @@
+Following packages provide company-mode support through third-party back-ends, or by including extra properties in the return value of their `completion-at-point-functions` function, which are consumed via `company-capf`.
+
+#### C/C++
+
+* [rtags][19]
+* [company-irony][20]
+* [company-c-headers][21]
+* [emacs-ycmd][24]
+
+#### C# 
+
+* [omnisharp-emacs][1]
+
+#### Clojure
+
+* [cider][16]
+* [company-cider][2]
+
+#### Common Lisp
+
+* [slime-company][3]
+
+#### Go
+
+* [gocode][4]
+
+#### Haskell
+
+* [company-ghc][22]
+
+#### Interactive shell
+
+* [readline-complete.el][5]
+
+#### Java
+
+* [emacs-eclim][6]
+
+#### JavaScript
+
+* [company-tern][7]
+* [ac-js2][8]
+* [jquery-doc.el][14]
+
+#### LaTeX
+
+* [company-auctex][23]
+
+#### OCaml
+
+* [ocp-index][18]
+* [company-ocp-index][9]
+
+#### PHP
+
+* [php-extras][17]
+
+#### Python
+
+* [company-anaconda][10]
+
+#### Ruby
+
+* [robe][11]
+* [inf-ruby][12]
+
+#### Scheme
+
+* [geiser][13]
+* [racket-mode][25]
+
+[1]: https://github.com/sp3ctum/omnisharp-emacs
+[2]: https://github.com/clojure-emacs/company-cider
+[3]: https://github.com/anwyn/slime-company
+[4]: https://github.com/nsf/gocode
+[5]: https://github.com/monsanto/readline-complete.el
+[6]: https://github.com/senny/emacs-eclim
+[7]: https://github.com/proofit404/company-tern
+[8]: https://github.com/ScottyB/ac-js2
+[9]: https://github.com/nojb/company-ocp-index
+[10]: https://github.com/proofit404/company-anaconda
+[11]: https://github.com/dgutov/robe
+[12]: https://github.com/nonsequitur/inf-ruby
+[13]: https://github.com/jaor/geiser
+[14]: https://github.com/ananthakumaran/jquery-doc.el
+[16]: https://github.com/clojure-emacs/cider
+[17]: https://github.com/arnested/php-extras
+[18]: https://github.com/OCamlPro/ocp-index
+[19]: https://github.com/Andersbakken/rtags
+[20]: https://github.com/Sarcasm/company-irony
+[21]: https://github.com/randomphrase/company-c-headers
+[22]: https://github.com/iquiw/company-ghc
+[23]: https://github.com/alexeyr/company-auctex/
+[24]: https://github.com/abingham/emacs-ycmd
+[25]: https://github.com/greghendershott/racket-mode
