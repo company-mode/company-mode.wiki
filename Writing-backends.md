@@ -5,9 +5,11 @@ This page is about writing backends
 This backend will suggest `foobar foobaz foobarbaz` whenever you type `foo`.
 
 ``` scheme
+(require 'cl-lib)
+
 (defun company-simple-backend (command &optional arg &rest ignored)
   (interactive (list 'interactive))
-  (case command
+  (cl-case command
     (interactive (company-begin-backend 'company-my-backend))
     (prefix (when (looking-back "foo\\>")
               (match-string 0)))
@@ -26,6 +28,8 @@ Tips:
 * Using `propertize` or `put-text-property`, you can differentiate between various overloads that should still complete to the same text, like `company-advanced--annotation` does.
 
 ``` scheme
+(require 'cl-lib)
+
 (defvar company-advanced-keywords
   '(("foo" "overload 1") ("foo" "overload 2") ("bar" "method 1")))
 
@@ -51,7 +55,7 @@ Tips:
 
 (defun company-advanced (command &optional arg &rest ignored)
   (interactive (list 'interactive))
-  (case command
+  (cl-case command
     (interactive (company-begin-backend 'company-advanced))
     (prefix (company-grab-symbol-cons "\\.\\|->" 2))
     (candidates (company-advanced--candidates arg))
