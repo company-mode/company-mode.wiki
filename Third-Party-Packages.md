@@ -27,6 +27,7 @@ Following packages provide company-mode support through third-party back-ends, o
 #### Haskell
 
 * [company-ghc][22]
+* [company-cabal][26]
 
 #### Interactive shell
 
@@ -93,3 +94,4 @@ Following packages provide company-mode support through third-party back-ends, o
 [23]: https://github.com/alexeyr/company-auctex/
 [24]: https://github.com/abingham/emacs-ycmd
 [25]: https://github.com/greghendershott/racket-mode
+[26]: https://github.com/iquiw/company-cabal
