@@ -14,7 +14,6 @@ Following packages provide company-mode support through third-party back-ends, o
 #### Clojure
 
 * [cider][16]
-* [company-cider][2]
 
 #### Common Lisp
 
@@ -75,7 +74,6 @@ Following packages provide company-mode support through third-party back-ends, o
 * [racket-mode][25]
 
 [1]: https://github.com/sp3ctum/omnisharp-emacs
-[2]: https://github.com/clojure-emacs/company-cider
 [3]: https://github.com/anwyn/slime-company
 [4]: https://github.com/nsf/gocode
 [5]: https://github.com/monsanto/readline-complete.el
