@@ -60,6 +60,10 @@ Following packages provide company-mode support through third-party back-ends, o
 
 * [company-anaconda][10]
 
+#### R
+
+* [company-ess][27]
+
 #### Ruby
 
 * [robe][11]
@@ -95,3 +99,4 @@ Following packages provide company-mode support through third-party back-ends, o
 [24]: https://github.com/abingham/emacs-ycmd
 [25]: https://github.com/greghendershott/racket-mode
 [26]: https://github.com/iquiw/company-cabal
+[27]: https://github.com/lompik/company-ess
