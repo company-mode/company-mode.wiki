@@ -63,6 +63,10 @@ Following packages provide company-mode support through third-party back-ends, o
 
 * [company-ess][27]
 
+#### Racket
+
+* [racket-mode][25]
+
 #### Ruby
 
 * [robe][11]
@@ -71,7 +75,6 @@ Following packages provide company-mode support through third-party back-ends, o
 #### Scheme
 
 * [geiser][13]
-* [racket-mode][25]
 
 [1]: https://github.com/sp3ctum/omnisharp-emacs
 [3]: https://github.com/anwyn/slime-company
