@@ -76,6 +76,10 @@ Following packages provide company-mode support through third-party back-ends, o
 
 * [geiser][13]
 
+#### SQL
+
+* [company-edbi][28]
+
 [1]: https://github.com/sp3ctum/omnisharp-emacs
 [3]: https://github.com/anwyn/slime-company
 [4]: https://github.com/nsf/gocode
@@ -101,3 +105,4 @@ Following packages provide company-mode support through third-party back-ends, o
 [25]: https://github.com/greghendershott/racket-mode
 [26]: https://github.com/iquiw/company-cabal
 [27]: https://github.com/lompik/company-ess
+[28]: https://github.com/proofit404/company-edbi
