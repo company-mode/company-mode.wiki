@@ -28,6 +28,10 @@ Following packages provide company-mode support through third-party back-ends, o
 * [company-ghc][22]
 * [company-cabal][26]
 
+#### HTTP
+
+* [company-restclient][30]
+
 #### Interactive shell
 
 * [readline-complete.el][5]
@@ -111,3 +115,4 @@ Following packages provide company-mode support through third-party back-ends, o
 [27]: https://github.com/lompik/company-ess
 [28]: https://github.com/proofit404/company-edbi
 [29]: https://github.com/vspinu/company-math
+[30]: https://github.com/iquiw/company-restclient
