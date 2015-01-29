@@ -19,6 +19,10 @@ Following packages provide company-mode support through third-party back-ends, o
 
 * [slime-company][3]
 
+#### Erlang
+
+* [company-distel][31]
+
 #### Go
 
 * [gocode][4]
@@ -116,3 +120,4 @@ Following packages provide company-mode support through third-party back-ends, o
 [28]: https://github.com/proofit404/company-edbi
 [29]: https://github.com/vspinu/company-math
 [30]: https://github.com/iquiw/company-restclient
+[31]: https://github.com/sebastiw/company-distel
