@@ -10,7 +10,7 @@ This backend will suggest `foobar foobaz foobarbaz` whenever you type `foo`.
 (defun company-simple-backend (command &optional arg &rest ignored)
   (interactive (list 'interactive))
   (cl-case command
-    (interactive (company-begin-backend 'company-my-backend))
+    (interactive (company-begin-backend 'company-simple-backend))
     (prefix (when (looking-back "foo\\>")
               (match-string 0)))
     (candidates (when (equal arg "foo")
