@@ -19,6 +19,10 @@ Following packages provide company-mode support through third-party back-ends, o
 
 * [slime-company][3]
 
+#### Coq / Gallina
+
+* [company-coq][32]
+
 #### Erlang
 
 * [company-distel][31]
@@ -121,3 +125,4 @@ Following packages provide company-mode support through third-party back-ends, o
 [29]: https://github.com/vspinu/company-math
 [30]: https://github.com/iquiw/company-restclient
 [31]: https://github.com/sebastiw/company-distel
+[32]: https://github.com/cpitclaudel/company-coq
