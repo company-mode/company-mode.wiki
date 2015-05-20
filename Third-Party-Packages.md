@@ -71,6 +71,7 @@ Following packages provide company-mode support through third-party back-ends, o
 #### Python
 
 * [company-anaconda][10]
+* [company-jedi][33]
 
 #### R
 
@@ -126,3 +127,4 @@ Following packages provide company-mode support through third-party back-ends, o
 [30]: https://github.com/iquiw/company-restclient
 [31]: https://github.com/sebastiw/company-distel
 [32]: https://github.com/cpitclaudel/company-coq
+[33]: https://github.com/syohex/emacs-company-jedi
