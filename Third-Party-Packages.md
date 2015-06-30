@@ -97,6 +97,9 @@ Following packages provide company-mode support through third-party back-ends, o
 #### Unicode
 * [company-math][29]
 
+#### Web
+* [company-web][34]
+
 [1]: https://github.com/sp3ctum/omnisharp-emacs
 [3]: https://github.com/anwyn/slime-company
 [4]: https://github.com/nsf/gocode
@@ -128,3 +131,4 @@ Following packages provide company-mode support through third-party back-ends, o
 [31]: https://github.com/sebastiw/company-distel
 [32]: https://github.com/cpitclaudel/company-coq
 [33]: https://github.com/syohex/emacs-company-jedi
+[34]: https://github.com/osv/company-web
