@@ -18,6 +18,7 @@ Following packages provide company-mode support through third-party back-ends, o
 #### Common Lisp
 
 * [slime-company][3]
+* [sly-company][35]
 
 #### Coq / Gallina
 
@@ -132,3 +133,4 @@ Following packages provide company-mode support through third-party back-ends, o
 [32]: https://github.com/cpitclaudel/company-coq
 [33]: https://github.com/syohex/emacs-company-jedi
 [34]: https://github.com/osv/company-web
+[35]: https://github.com/capitaomorte/sly-company
