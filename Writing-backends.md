@@ -24,6 +24,7 @@ This backend will complete after `.` or `->`, using `company-advanced-keywords` 
 
 Tips: 
 
+* Company offers various functions (like `company-grab-symbol/word`) to fetch the prefix for which to complete. The exact symbol/word that is returned will vary for different major modes as the decision which characters constitute a symbol/word depends on the current major mode's syntax table.
 * Using `company-grab-symbol-cons` simplifies writing the `prefix` part.
 * Using `propertize` or `put-text-property`, you can differentiate between various overloads that should still complete to the same text, like `company-advanced--annotation` does.
 
