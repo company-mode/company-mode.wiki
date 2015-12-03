@@ -2,18 +2,18 @@
 
 ```elisp
 (eval-after-load 'company
-  (progn
-    (define-key company-active-map (kbd "TAB") 'company-complete-common-or-cycle)
-    (define-key company-active-map (kbd "<tab>") 'company-complete-common-or-cycle)))
+  '(progn
+     (define-key company-active-map (kbd "TAB") 'company-complete-common-or-cycle)
+     (define-key company-active-map (kbd "<tab>") 'company-complete-common-or-cycle)))
 ```
 
 If you wish to have `S-TAB` as well to cycle the other way around:
 
 ```elisp
 (eval-after-load 'company
-  (progn
-    (define-key company-active-map (kbd "S-TAB") 'company-select-previous)
-    (define-key company-active-map (kbd "<backtab>") 'company-select-previous)))
+  '(progn
+     (define-key company-active-map (kbd "S-TAB") 'company-select-previous)
+     (define-key company-active-map (kbd "<backtab>") 'company-select-previous)))
 ```
 
 The current candidate isn't displayed inline except when there's only one left.  You can rectify this by switching out `company-preview-if-just-one-frontend` for `company-preview-frontend`:
