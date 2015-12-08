@@ -25,7 +25,13 @@ The current candidate isn't displayed inline except when there's only one left. 
         company-echo-metadata-frontend)
 ```
 
-Finally, it feels a bit weird that typing a key like `SPC` won't insert the candidate and the key.  Customize `company-auto-complete` for this and for more control, `company-auto-complete-chars` as well:
+Finally, to cancel selections by typing non-matching characters, customize `company-require-match`:
+
+```elisp
+(setq company-require-match 'never)
+```
+
+If you prefer it the other way around (keys like `SPC` finishing completion), customize `company-auto-complete` instead and for more control, `company-auto-complete-chars` as well:
 
 ```elisp
 (setq company-auto-complete t)
