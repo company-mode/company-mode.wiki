@@ -1,4 +1,4 @@
-Following packages provide company-mode support through third-party back-ends, or by including extra properties in the return value of their `completion-at-point-functions` function, which are consumed via `company-capf`.
+The following packages provide `company-mode` support through third-party backends, or by including extra properties in the return value of their `completion-at-point-functions` function, which are consumed via `company-capf`.
 
 #### C/C++
 
