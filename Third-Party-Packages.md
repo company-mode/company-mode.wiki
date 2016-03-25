@@ -24,6 +24,10 @@ The following packages provide `company-mode` support through third-party backen
 
 * [company-coq][32]
 
+#### D
+
+* [company-dcd][36]
+
 #### Erlang
 
 * [company-distel][31]
@@ -134,3 +138,4 @@ The following packages provide `company-mode` support through third-party backen
 [33]: https://github.com/syohex/emacs-company-jedi
 [34]: https://github.com/osv/company-web
 [35]: https://github.com/capitaomorte/sly-company
+[36]: https://github.com/tsukimizake/company-dcd
