@@ -42,7 +42,7 @@ See https://github.com/company-mode/company-mode/pull/524 for more info.
 
 ```elisp
   (defun company-ac-setup ()
-    "Sets up `company-mode` to behave similarly to `auto-complete-mode`."
+    "Sets up `company-mode' to behave similarly to `auto-complete-mode'."
     (setq company-require-match nil)
     (setq company-auto-complete #'company-tooltip-visible-p)
     (setq company-frontends '(company-echo-metadata-frontend
