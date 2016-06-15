@@ -36,3 +36,22 @@ If you prefer it the other way around (keys like `SPC` finishing completion), cu
 ```elisp
 (setq company-auto-complete t)
 ```
+
+# Getting similar completions to Auto complete by default
+See https://github.com/company-mode/company-mode/pull/524 for more info.
+
+```elisp
+  (defun company-ac-setup ()
+    "Sets up company to behave similarly to auto-complete mode."
+    (setq company-require-match nil)
+    (setq company-auto-complete #'company-tooltip-visible-p)
+    (setq company-frontends '(company-echo-metadata-frontend
+                              company-pseudo-tooltip-unless-just-one-frontend-with-delay
+                              company-preview-frontend))
+    (define-key company-active-map [tab]
+      'company-select-next-if-tooltip-visible-or-complete-selection)
+    (define-key company-active-map (kbd "TAB")
+      'company-select-next-if-tooltip-visible-or-complete-selection))
+```
+
+
