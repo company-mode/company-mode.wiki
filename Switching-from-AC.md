@@ -37,7 +37,7 @@ If you prefer it the other way around (keys like `SPC` finishing completion), cu
 (setq company-auto-complete t)
 ```
 
-# Getting popup behavior similar to `auto-complete-mode`
+# Setting up similar popup behavior
 See https://github.com/company-mode/company-mode/pull/524 for more info.
 
 ```elisp
