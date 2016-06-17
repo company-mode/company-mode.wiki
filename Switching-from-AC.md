@@ -59,5 +59,14 @@ See https://github.com/company-mode/company-mode/pull/524 for more info.
 
    (company-ac-setup)
 ```
+When using (company-ac-setup), the color of faces of the completions (company-preview and company-preview-common) might be different. If this is not preferred, to get matching colors, this is an option:
+```
+    (eval-after-load 'company
+      (lambda ()
+        (set-face-attribute
+         'company-preview
+         nil
+         :background (face-attribute 'company-preview-common :background))))
+```
 
 
