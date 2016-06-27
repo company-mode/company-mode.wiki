@@ -99,6 +99,10 @@ The following packages provide `company-mode` support through third-party backen
 
 * [company-edbi][28]
 
+#### Swift
+
+* [company-sourcekit][37]
+
 #### Unicode
 * [company-math][29]
 
@@ -139,3 +143,4 @@ The following packages provide `company-mode` support through third-party backen
 [34]: https://github.com/osv/company-web
 [35]: https://github.com/capitaomorte/sly-company
 [36]: https://github.com/tsukimizake/company-dcd
+[37]: https://github.com/nathankot/company-sourcekit
