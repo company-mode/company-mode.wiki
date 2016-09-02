@@ -66,6 +66,7 @@ The following packages provide `company-mode` support through third-party backen
 
 #### OCaml
 
+* [merlin][38]
 * [ocp-index][18]
 * [company-ocp-index][9]
 
@@ -144,3 +145,4 @@ The following packages provide `company-mode` support through third-party backen
 [35]: https://github.com/capitaomorte/sly-company
 [36]: https://github.com/tsukimizake/company-dcd
 [37]: https://github.com/nathankot/company-sourcekit
+[38]: https://github.com/the-lambda-church/merlin
