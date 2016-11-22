@@ -1,6 +1,6 @@
 Welcome to the company-mode wiki!
 
-#Color customization
+##Color customization
 from the company-go page
 
     (custom-set-faces
