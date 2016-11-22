@@ -2,6 +2,7 @@ Welcome to the company-mode wiki!
 
 Color customization
 from the company-go page
+
     (custom-set-faces
      '(company-preview
        ((t (:foreground "darkgray" :underline t))))
