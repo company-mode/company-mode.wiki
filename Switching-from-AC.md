@@ -73,6 +73,7 @@ When using (company-ac-setup), the color of faces of the completions (company-pr
 
 (From the company-go README)
 
+```elisp
     (custom-set-faces
      '(company-preview
        ((t (:foreground "darkgray" :underline t))))
@@ -88,3 +89,4 @@ When using (company-ac-setup), the color of faces of the completions (company-pr
      '(company-tooltip-common-selection
        ((((type x)) (:inherit company-tooltip-selection :weight bold))
         (t (:inherit company-tooltip-selection)))))
+```
