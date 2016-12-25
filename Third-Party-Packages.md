@@ -31,6 +31,7 @@ The following packages provide `company-mode` support through third-party backen
 #### Erlang
 
 * [company-distel][31]
+* [company-erlang][39]
 
 #### Go
 
@@ -146,3 +147,4 @@ The following packages provide `company-mode` support through third-party backen
 [36]: https://github.com/tsukimizake/company-dcd
 [37]: https://github.com/nathankot/company-sourcekit
 [38]: https://github.com/the-lambda-church/merlin
+[39]: https://github.com/s-kostyaev/company-erlang
