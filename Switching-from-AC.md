@@ -22,7 +22,7 @@ The current candidate isn't displayed inline except when there's only one left. 
 (setq company-frontends
       '(company-pseudo-tooltip-unless-just-one-frontend
         company-preview-frontend
-        company-echo-metadata-frontend)
+        company-echo-metadata-frontend))
 ```
 
 Finally, to cancel selections by typing non-matching characters, customize `company-require-match`:
