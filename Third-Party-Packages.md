@@ -71,6 +71,10 @@ The following packages provide `company-mode` support through third-party backen
 * [ocp-index][18]
 * [company-ocp-index][9]
 
+#### Perl5
+
+* [company-plsense][40]
+
 #### PHP
 
 * [php-extras][17]
@@ -148,3 +152,4 @@ The following packages provide `company-mode` support through third-party backen
 [37]: https://github.com/nathankot/company-sourcekit
 [38]: https://github.com/the-lambda-church/merlin
 [39]: https://github.com/s-kostyaev/company-erlang
+[40]: https://github.com/CeleritasCelery/company-plsense
