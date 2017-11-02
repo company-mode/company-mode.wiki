@@ -119,7 +119,7 @@ The following packages provide `company-mode` support through third-party backen
 [3]: https://github.com/anwyn/slime-company
 [4]: https://github.com/nsf/gocode
 [5]: https://github.com/monsanto/readline-complete.el
-[6]: https://github.com/senny/emacs-eclim
+[6]: https://github.com/emacs-eclim/emacs-eclim
 [7]: https://github.com/proofit404/company-tern
 [8]: https://github.com/ScottyB/ac-js2
 [9]: https://github.com/nojb/company-ocp-index
