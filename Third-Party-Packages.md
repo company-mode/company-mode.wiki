@@ -101,6 +101,10 @@ The following packages provide `company-mode` support through third-party backen
 
 * [geiser][13]
 
+#### Solidity
+
+* [company-solidity][41]
+
 #### SQL
 
 * [company-edbi][28]
@@ -153,3 +157,4 @@ The following packages provide `company-mode` support through third-party backen
 [38]: https://github.com/the-lambda-church/merlin
 [39]: https://github.com/s-kostyaev/company-erlang
 [40]: https://github.com/CeleritasCelery/company-plsense
+[41]: https://github.com/ssmolkin1/company-solidity
