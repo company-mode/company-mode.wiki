@@ -1,5 +1,9 @@
 The following packages provide `company-mode` support through third-party backends, or by including extra properties in the return value of their `completion-at-point-functions` function, which are consumed via `company-capf`.
 
+#### Language Server Protocol
+
+* [company-lsp][42]
+
 #### C/C++
 
 * [rtags][19]
@@ -158,3 +162,4 @@ The following packages provide `company-mode` support through third-party backen
 [39]: https://github.com/s-kostyaev/company-erlang
 [40]: https://github.com/CeleritasCelery/company-plsense
 [41]: https://github.com/ssmolkin1/company-solidity
+[42]: https://github.com/tigersoldier/company-lsp
