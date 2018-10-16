@@ -117,6 +117,10 @@ The following packages provide `company-mode` support through third-party backen
 
 * [company-sourcekit][37]
 
+#### Terraform
+
+* [company-terraform][43]
+
 #### Unicode
 * [company-math][29]
 
@@ -163,3 +167,4 @@ The following packages provide `company-mode` support through third-party backen
 [40]: https://github.com/CeleritasCelery/company-plsense
 [41]: https://github.com/ssmolkin1/company-solidity
 [42]: https://github.com/tigersoldier/company-lsp
+[43]: https://github.com/rafalcieslak/emacs-company-terraform
