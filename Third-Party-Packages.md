@@ -61,6 +61,7 @@ The following packages provide `company-mode` support through third-party backen
 #### JavaScript
 
 * [company-tern][7]
+* [company-flow][44]
 * [ac-js2][8]
 * [jquery-doc.el][14]
 
@@ -168,3 +169,4 @@ The following packages provide `company-mode` support through third-party backen
 [41]: https://github.com/ssmolkin1/company-solidity
 [42]: https://github.com/tigersoldier/company-lsp
 [43]: https://github.com/rafalcieslak/emacs-company-terraform
+[44]: https://github.com/aaronjensen/company-flow
