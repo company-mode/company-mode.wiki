@@ -122,6 +122,10 @@ The following packages provide `company-mode` support through third-party backen
 
 * [company-terraform][43]
 
+#### Tmux
+
+* [tmux][45]
+
 #### Unicode
 * [company-math][29]
 
@@ -170,3 +174,4 @@ The following packages provide `company-mode` support through third-party backen
 [42]: https://github.com/tigersoldier/company-lsp
 [43]: https://github.com/rafalcieslak/emacs-company-terraform
 [44]: https://github.com/aaronjensen/company-flow
+[45]: https://github.com/Mic92/company-tmux
