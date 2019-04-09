@@ -83,6 +83,7 @@ The following packages provide `company-mode` support through third-party backen
 #### PHP
 
 * [php-extras][17]
+* [company-php][46]
 
 #### Python
 
@@ -175,3 +176,4 @@ The following packages provide `company-mode` support through third-party backen
 [43]: https://github.com/rafalcieslak/emacs-company-terraform
 [44]: https://github.com/aaronjensen/company-flow
 [45]: https://github.com/Mic92/company-tmux
+[46]: https://github.com/xcwen/ac-php
