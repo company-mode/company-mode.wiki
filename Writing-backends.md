@@ -18,6 +18,8 @@ This backend will suggest `foobar foobaz foobarbaz` whenever you type `foo`.
     (meta (format "This value is named %s" arg))))
 ```
 
+You can test that this works by evaluating the function in emacs, typing `foo`, and then `M-x company-simple-backend` while your cursor is just after `foo`.
+
 ### Advanced example
 
 This backend will complete after `.` or `->`, using `company-advanced-keywords` to generate `meta` & `annotate` strings. To understand what `annotation` or `meta` does, read the docstring of the variable `company-backends`. 
