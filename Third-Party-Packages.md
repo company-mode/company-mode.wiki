@@ -70,6 +70,9 @@ The following packages provide `company-mode` support through third-party backen
 * [company-auctex][23]
 * [company-math][29]
 
+#### Ledger
+* [company-ledger][47]
+
 #### OCaml
 
 * [merlin][38]
@@ -177,3 +180,4 @@ The following packages provide `company-mode` support through third-party backen
 [44]: https://github.com/aaronjensen/company-flow
 [45]: https://github.com/Mic92/company-tmux
 [46]: https://github.com/xcwen/ac-php
+[47]: https://github.com/debanjum/company-ledger
