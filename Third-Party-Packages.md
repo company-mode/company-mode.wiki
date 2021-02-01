@@ -126,6 +126,10 @@ The following packages provide `company-mode` support through third-party backen
 
 * [company-terraform][43]
 
+#### Text
+
+* [company-wordfreq][48]
+
 #### Tmux
 
 * [tmux][45]
@@ -181,3 +185,4 @@ The following packages provide `company-mode` support through third-party backen
 [45]: https://github.com/Mic92/company-tmux
 [46]: https://github.com/xcwen/ac-php
 [47]: https://github.com/debanjum/company-ledger
+[48]: https://github.com/johannes-mueller/company-wordfreq.el
