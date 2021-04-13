@@ -1,8 +1,6 @@
 You can setup a more feature-full icon experience compared to the default unicode icons (#1083) with all-the-icons.
 
-![screenshot](https://user-images.githubusercontent.com/23294780/113089111-df4c0300-91de-11eb-8d22-241be72eb22b.png)
-
-![screenshot](https://user-images.githubusercontent.com/23294780/112870159-d27fc000-90b5-11eb-9498-08114d154801.png)
+![screenshot](https://user-images.githubusercontent.com/23294780/114573021-ec053800-9c6f-11eb-9881-2cf19d134aba.png)
 
 ```lisp
 (require 'company)
@@ -70,7 +68,9 @@ turning this into a hashset.")
 ## Nerd Icons
 Terminal users will often end up certain fonts taking priority over other fonts and thus icons not matching their GUI counterparts. You can fix this using the [nerd-fonts](https://github.com/twlz0ne/nerd-fonts.el) package instead of all-the-icons and even merge the two together (see [all-the-icons#220](https://github.com/domtronn/all-the-icons.el/issues/220)).
 
-This is the icon configuration (replace with the one above) for the screenshots shown previously.
+![screenshot](https://user-images.githubusercontent.com/23294780/113089111-df4c0300-91de-11eb-8d22-241be72eb22b.png)
+
+![screenshot](https://user-images.githubusercontent.com/23294780/112870159-d27fc000-90b5-11eb-9498-08114d154801.png)
 
 ```lisp
 
