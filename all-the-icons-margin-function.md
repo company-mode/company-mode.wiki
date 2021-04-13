@@ -21,6 +21,64 @@ You can setup a more feature-full icon experience compared to the default unicod
    #'cons
    (cl-loop
     for parent-face in '(company-icon+ company-current-icon+)
+    collect `((text        . ,(all-the-icons-wicon "hot"                            :face parent-face))
+              (method      . ,(propertize "ƒ"                                       'face `(:inherit (all-the-icons-lyellow ,parent-face))))
+              (function    . ,(all-the-icons-material "functions"                   :face `(:inherit (all-the-icons-lyellow ,parent-face))))
+              (constructor . ,(all-the-icons-material "create"                      :face parent-face))
+              (field       . ,(all-the-icons-faicon "tag"                           :face parent-face))
+              (variable    . ,(all-the-icons-faicon "cube"                          :face parent-face))
+              (class       . ,(all-the-icons-faicon "star"                          :face `(:inherit (all-the-icons-lred ,parent-face))))
+              (interface   . ,(all-the-icons-faicon "arrow-circle-o-down"           :face parent-face))
+              (module      . ,(all-the-icons-octicon "package"                      :face parent-face))
+              (property    . ,(all-the-icons-octicon "code"                         :face parent-face))
+              (unit        . ,(all-the-icons-faicon "sun-o"                         :face parent-face))
+              (value       . ,(all-the-icons-fileicon "xmos"                        :face parent-face))
+              (enum        . ,(all-the-icons-faicon  "sort-alpha-asc"               :face `(:inherit (all-the-icons-lorange ,parent-face))))
+              (keyword     . ,(all-the-icons-faicon "apple"                         :face parent-face))
+              (snippet     . ,(all-the-icons-material "subdirectory_arrow_left"     :face parent-face))
+              (color       . ,(all-the-icons-material "palette"                     :face parent-face))
+              (file        . ,(all-the-icons-faicon "file-o"                        :face parent-face))
+              (reference   . ,(all-the-icons-material "format_list_bulleted"        :face parent-face)))))
+  "Association between `eglot' LSP kinds and annotation icons for `company-mode'.
+To reduce the amount of redundant processing in the margin function, this is defined
+as a cons cell of icon alists, with the car alist being for regular candidates in the
+company popup and the cdr alist for the current-candidate.
+
+This structure means you don't have to do any processing, or propertising to pick an
+icon for a candidate. A simple alist lookup is all you need... it might be worth
+turning this into a hashset.")
+
+(defconst all-the-icons-default-completion-icon+
+  (cons (all-the-icons-nerd-oct "file" :face 'company-icon+)
+        (all-the-icons-nerd-oct "file" :face 'company-current-icon+)))
+
+(setq company-format-margin-function
+      (defun company-format-margin-function+ (candidate selected)
+        (concat
+         (make-string company-tooltip-margin ? )
+         (or
+          (when-let ((kind (company-call-backend 'kind candidate)))
+            (alist-get kind
+                       (if selected
+                           (cdr all-the-icons-lsp-kinds+)
+                         (car all-the-icons-lsp-kinds+))))
+          (if selected
+              (cdr all-the-icons-default-completion-icon+)
+            (car all-the-icons-default-completion-icon+))))))
+```
+
+## Nerd Icons
+Terminal users will often end up certain fonts taking priority over other fonts and thus icons not matching their GUI counterparts. You can fix this using the [nerd-fonts](https://github.com/twlz0ne/nerd-fonts.el) package instead of all-the-icons and even merge the two together (see [all-the-icons#220](https://github.com/domtronn/all-the-icons.el/issues/220)).
+
+This is the icon configuration (replace with the one above) for the screenshots shown previously.
+
+```lisp
+
+(defconst all-the-icons-lsp-kinds+
+  (apply
+   #'cons
+   (cl-loop
+    for parent-face in '(company-icon+ company-current-icon+)
     ;; TODO: Replace with whatever icons you want to use in place of these LSP kinds.
     collect `((text        . ,(all-the-icons-nerd-seti "text"                       :face parent-face))
               (method      . ,(propertize "ƒ"                                       'face `(:inherit (an-old-hope-yellow-int ,parent-face))))
@@ -48,22 +106,4 @@ company popup and the cdr alist for the current-candidate.
 This structure means you don't have to do any processing, or propertising to pick an
 icon for a candidate. A simple alist lookup is all you need... it might be worth
 turning this into a hashset.")
-
-(defconst all-the-icons-default-completion-icon+
-  (cons (all-the-icons-nerd-oct "file" :face 'company-icon+)
-        (all-the-icons-nerd-oct "file" :face 'company-current-icon+)))
-
-(setq company-format-margin-function
-      (defun company-format-margin-function+ (candidate selected)
-        (concat
-         (make-string company-tooltip-margin ? )
-         (or
-          (when-let ((kind (company-call-backend 'kind candidate)))
-            (alist-get kind
-                       (if selected
-                           (cdr all-the-icons-lsp-kinds+)
-                         (car all-the-icons-lsp-kinds+))))
-          (if selected
-              (cdr all-the-icons-default-completion-icon+)
-            (car all-the-icons-default-completion-icon+))))))
 ```
