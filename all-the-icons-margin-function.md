@@ -49,8 +49,8 @@ icon for a candidate. A simple alist lookup is all you need... it might be worth
 turning this into a hashset.")
 
 (defconst all-the-icons-default-completion-icon+
-  (cons (all-the-icons-faion "leaf" :face 'company-icon+)
-        (all-the-icons-faico "leaf" :face 'company-current-icon+)))
+  (cons (all-the-icons-faicon "leaf" :face 'company-icon+)
+        (all-the-icons-faicon "leaf" :face 'company-current-icon+)))
 
 (setq company-format-margin-function
       (defun company-format-margin-function+ (candidate selected)
