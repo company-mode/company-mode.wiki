@@ -18,8 +18,8 @@ You can setup a more feature-full icon experience compared to the default unicod
    (cl-loop
     for parent-face in '(company-icon+ company-current-icon+)
     collect `((text        . ,(all-the-icons-material "text_fields"                 :face parent-face))
-              (method      . ,(propertize "ƒ"   'face `(:inherit (all-the-icons-lyellow ,parent-face))))
-              (function    . ,(propertize "ƒ"   'face `(:inherit (all-the-icons-lyellow ,parent-face))))
+              (method      . ,(all-the-icons-material "functions" :face `(:inherit (all-the-icons-lyellow ,parent-face))))
+              (function    . ,(all-the-icons-material "functions" :face `(:inherit (all-the-icons-lyellow ,parent-face))))
               (constructor . ,(all-the-icons-material "create"                    :face parent-face))
               (field       . ,(all-the-icons-material "adjust" :face `(:inherit (all-the-icons-lorange ,parent-face))))
               (variable    . ,(all-the-icons-material "adjust"                      :face parent-face))
