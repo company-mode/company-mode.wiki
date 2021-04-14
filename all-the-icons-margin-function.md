@@ -1,4 +1,6 @@
-You can setup a more feature-full icon experience compared to the default unicode icons (#1083) with all-the-icons.
+If your Emacs doesn't support SVG and/or you use it in a terminal a lot, the built-in alternative "icons" are pretty simple.
+
+But you can setup a more feature-full experience compared to the default text icons (#1083) with all-the-icons.
 
 ```lisp
 (require 'company)
