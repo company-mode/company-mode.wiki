@@ -1,6 +1,8 @@
 If your Emacs doesn't support SVG and/or you use it in a terminal a lot, the built-in alternative "icons" are pretty simple.
 
-But you can setup a more feature-full experience compared to the default text icons (#1083) with all-the-icons.
+But you can setup a more featureful experience compared to the default text icons (#1083) with all-the-icons.
+
+![Screenshot from 2021-04-14 09-17-44_s](https://user-images.githubusercontent.com/271877/114788396-0a5f5680-9d8a-11eb-8988-a75fe928a598.png)
 
 ```lisp
 (require 'company)
