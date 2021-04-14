@@ -1,7 +1,5 @@
 You can setup a more feature-full icon experience compared to the default unicode icons (#1083) with all-the-icons.
 
-![screenshot](https://user-images.githubusercontent.com/23294780/114573021-ec053800-9c6f-11eb-9881-2cf19d134aba.png)
-
 ```lisp
 (require 'company)
 (require 'all-the-icons)
@@ -19,24 +17,27 @@ You can setup a more feature-full icon experience compared to the default unicod
    #'cons
    (cl-loop
     for parent-face in '(company-icon+ company-current-icon+)
-    collect `((text        . ,(all-the-icons-wicon "hot"                            :face parent-face))
-              (method      . ,(propertize "ƒ"                                       'face `(:inherit (all-the-icons-lyellow ,parent-face))))
-              (function    . ,(all-the-icons-material "functions"                   :face `(:inherit (all-the-icons-lyellow ,parent-face))))
-              (constructor . ,(all-the-icons-material "create"                      :face parent-face))
-              (field       . ,(all-the-icons-faicon "tag"                           :face parent-face))
-              (variable    . ,(all-the-icons-faicon "cube"                          :face parent-face))
-              (class       . ,(all-the-icons-faicon "star"                          :face `(:inherit (all-the-icons-lred ,parent-face))))
-              (interface   . ,(all-the-icons-faicon "arrow-circle-o-down"           :face parent-face))
-              (module      . ,(all-the-icons-octicon "package"                      :face parent-face))
-              (property    . ,(all-the-icons-octicon "code"                         :face parent-face))
-              (unit        . ,(all-the-icons-faicon "sun-o"                         :face parent-face))
-              (value       . ,(all-the-icons-fileicon "xmos"                        :face parent-face))
-              (enum        . ,(all-the-icons-faicon  "sort-alpha-asc"               :face `(:inherit (all-the-icons-lorange ,parent-face))))
-              (keyword     . ,(all-the-icons-faicon "apple"                         :face parent-face))
-              (snippet     . ,(all-the-icons-material "subdirectory_arrow_left"     :face parent-face))
+    collect `((text        . ,(all-the-icons-material "text_fields"                 :face parent-face))
+              (method      . ,(propertize "ƒ"   'face `(:inherit (all-the-icons-lyellow ,parent-face))))
+              (function    . ,(propertize "ƒ"   'face `(:inherit (all-the-icons-lyellow ,parent-face))))
+              (constructor . ,(all-the-icons-material "create"                    :face parent-face))
+              (field       . ,(all-the-icons-material "adjust" :face `(:inherit (all-the-icons-lorange ,parent-face))))
+              (variable    . ,(all-the-icons-material "adjust"                      :face parent-face))
+              (class       . ,(all-the-icons-material "class" :face `(:inherit (all-the-icons-lred ,parent-face))))
+              (interface   . ,(all-the-icons-material "settings_input_component"    :face parent-face))
+              (module      . ,(all-the-icons-material "view_module"                 :face parent-face))
+              (property    . ,(all-the-icons-material "settings"                    :face parent-face))
+              (unit        . ,(all-the-icons-material "straighten"                  :face parent-face))
+              (value       . ,(all-the-icons-material "filter_1"                    :face parent-face))
+              (enum        . ,(all-the-icons-material "plus_one" :face `(:inherit (all-the-icons-lorange ,parent-face))))
+              (keyword     . ,(all-the-icons-material "filter_center_focus"         :face parent-face))
+              (snippet     . ,(all-the-icons-material "short_text"                  :face parent-face))
+              (template    . ,(all-the-icons-material "short_text"                  :face parent-face))
               (color       . ,(all-the-icons-material "palette"                     :face parent-face))
-              (file        . ,(all-the-icons-faicon "file-o"                        :face parent-face))
-              (reference   . ,(all-the-icons-material "format_list_bulleted"        :face parent-face)))))
+              (file        . ,(all-the-icons-material "insert_drive_file"           :face parent-face))
+              (folder      . ,(all-the-icons-material "folder"                      :face parent-face))
+              (reference   . ,(all-the-icons-material "collections_bookmark"        :face parent-face))
+              (struct      . ,(all-the-icons-material "streetview"                  :face parent-face)))))
   "Association between `eglot' LSP kinds and annotation icons for `company-mode'.
 To reduce the amount of redundant processing in the margin function, this is defined
 as a cons cell of icon alists, with the car alist being for regular candidates in the
