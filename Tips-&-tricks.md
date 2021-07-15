@@ -24,3 +24,14 @@ First <kbd>TAB</kbd> keypress will complete the common part of all completions, 
 # Documentation pop-up for company
 The package `company-quickhelp` is great if you want to see documentation for a function pop-up on the fly.  
 https://github.com/expez/company-quickhelp
+
+# Configure different backends for different modes
+Example:
+```el
+(add-hook 'text-mode-hook
+          (lambda ()
+            (set (make-local-variable 'company-backends)
+                 '(company-ispell))))
+```
+For more information on backends configuration and usage, read `C-h v company-backends` documentation.
+
