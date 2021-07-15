@@ -30,8 +30,7 @@ Example:
 ```el
 (add-hook 'text-mode-hook
           (lambda ()
-            (set (make-local-variable 'company-backends)
-                 '(company-ispell))))
+            (setq-local company-backends '(company-ispell))))
 ```
 For more information on backends configuration and usage, read `C-h v company-backends` documentation.
 
