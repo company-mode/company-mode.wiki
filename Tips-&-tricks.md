@@ -28,9 +28,10 @@ https://github.com/expez/company-quickhelp
 # Configure different backends for different modes
 Example:
 ```el
-(add-hook 'text-mode-hook
-          (lambda ()
-            (setq-local company-backends '(company-ispell))))
+(defun my-text-mode-hook ()
+  (setq-local company-backends '(company-ispell)))
+
+(add-hook 'text-mode-hook #'my-text-mode-hook)
 ```
 For more information on backends configuration and usage, read `C-h v company-backends` documentation.
 
