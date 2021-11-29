@@ -36,3 +36,22 @@ Example:
 ```
 For more information on backends configuration and usage, read `C-h v company-backends` documentation.
 
+# Enable bindings conditionally: for a shown tooltip
+
+```el
+(defun my-company-keymap--filter-by-tooltip (command)
+  "Return a COMMAND if a tooltip is shown; otherwise return nil."
+  (when (and (boundp 'company-pseudo-tooltip-overlay)
+             (overlayp company-pseudo-tooltip-overlay))
+    command))
+
+(define-key company-active-map (kbd "C-n")
+            '(menu-item ""
+                        company-select-next-or-abort
+                        :filter my-company-keymap--filter-by-tooltip))
+
+(define-key company-active-map (kbd "C-p")
+            '(menu-item ""
+                        company-select-previous-or-abort
+                        :filter my-company-keymap--filter-by-tooltip))
+```
