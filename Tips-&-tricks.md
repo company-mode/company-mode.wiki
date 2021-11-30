@@ -38,6 +38,10 @@ For more information on backends configuration and usage, read `C-h v company-ba
 
 # Enable bindings conditionally: for a shown tooltip
 
+The following example is convenient to use [in conjunction with a delayed tooltip](https://github.com/company-mode/company-mode/discussions/1214):
+
+`company-pseudo-tooltip-unless-just-one-frontend-with-delay`.
+
 ```el
 (defun my-company-keymap--filter-by-tooltip (command)
   "Return a COMMAND if a tooltip is shown; otherwise return nil."
