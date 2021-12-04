@@ -1,5 +1,7 @@
 The following packages provide `company-mode` support through third-party backends, or by including extra properties in the return value of their `completion-at-point-functions` function, which are consumed via `company-capf`.
 
+For more details, see [guidelines for third-party backends developers](https://github.com/company-mode/company-mode/blob/master/CONTRIBUTING.md#guidelines-for-third-party-packages).
+
 #### Language Server Protocol
 
 * [lsp-mode][42]
