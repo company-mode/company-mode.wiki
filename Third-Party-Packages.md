@@ -50,6 +50,7 @@ For more details, see [guidelines for third-party backends developers](https://g
 
 #### Interactive shell
 
+* [company-shell][50]
 * [readline-complete.el][5]
 
 #### JavaScript
@@ -164,3 +165,4 @@ For more details, see [guidelines for third-party backends developers](https://g
 [47]: https://github.com/debanjum/company-ledger
 [48]: https://github.com/johannes-mueller/company-wordfreq.el
 [49]: https://github.com/joaotavora/eglot
+[50]: https://github.com/Alexander-Miller/company-shell
