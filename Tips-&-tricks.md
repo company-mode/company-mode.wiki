@@ -16,6 +16,8 @@ The <kbd>TAB</kbd> key often does either of these functions. And here's how to m
 ```el
 (with-eval-after-load 'company
  (define-key company-active-map (kbd "TAB") #'company-complete-common-or-cycle)
+ (define-key company-active-map (kbd "<tab>") #'company-complete-common-or-cycle)
+ (define-key company-active-map (kbd "S-TAB") (lambda () (interactive) (company-complete-common-or-cycle -1)))
  (define-key company-active-map (kbd "<backtab>") (lambda () (interactive) (company-complete-common-or-cycle -1))))
 ```
 
