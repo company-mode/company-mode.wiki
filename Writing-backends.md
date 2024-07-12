@@ -4,7 +4,7 @@ This page is about writing backends
 
 This backend will suggest `foobar foobaz foobarbaz` whenever you type `foo`.
 
-``` scheme
+```lisp
 (require 'cl-lib)
 
 (defun company-simple-backend (command &optional arg &rest ignored)
@@ -30,7 +30,7 @@ Tips:
 * Using `company-grab-symbol-cons` simplifies writing the `prefix` part.
 * Using `propertize` or `put-text-property`, you can differentiate between various overloads that should still complete to the same text, like `company-advanced--annotation` does.
 
-``` scheme
+```lisp
 (require 'cl-lib)
 
 (defvar company-advanced-keywords
