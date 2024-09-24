@@ -13,18 +13,14 @@ For more details, see [guidelines for third-party backends developers](https://g
 * [company-irony][20]
 * [company-c-headers][21]
 
-#### C# 
-
-* [omnisharp-emacs][1]
-
 #### Clojure
 
 * [cider][16]
 
 #### Common Lisp
 
-* [slime-company][3]
 * [sly][35]
+* [slime-company][3]
 
 #### Coq / Gallina
 
@@ -39,11 +35,6 @@ For more details, see [guidelines for third-party backends developers](https://g
 * [company-distel][31]
 * [company-erlang][39]
 
-#### Haskell
-
-* [company-ghc][22]
-* [company-cabal][26]
-
 #### HTTP
 
 * [company-restclient][30]
@@ -56,8 +47,6 @@ For more details, see [guidelines for third-party backends developers](https://g
 #### JavaScript
 
 * [company-flow][44]
-* [ac-js2][8]
-* [jquery-doc.el][14]
 
 #### LaTeX
 
@@ -125,25 +114,20 @@ For more details, see [guidelines for third-party backends developers](https://g
 #### Web
 * [company-web][34]
 
-[1]: https://github.com/sp3ctum/omnisharp-emacs
 [3]: https://github.com/anwyn/slime-company
 [5]: https://github.com/monsanto/readline-complete.el
-[8]: https://github.com/ScottyB/ac-js2
 [10]: https://github.com/proofit404/company-anaconda
 [11]: https://github.com/dgutov/robe
 [12]: https://github.com/nonsequitur/inf-ruby
 [13]: https://gitlab.com/emacs-geiser/geiser
-[14]: https://github.com/ananthakumaran/jquery-doc.el
 [16]: https://github.com/clojure-emacs/cider
 [17]: https://github.com/arnested/php-extras
 [18]: https://github.com/OCamlPro/ocp-index
 [19]: https://github.com/Andersbakken/rtags
 [20]: https://github.com/Sarcasm/company-irony
 [21]: https://github.com/randomphrase/company-c-headers
-[22]: https://github.com/iquiw/company-ghc
 [23]: https://github.com/alexeyr/company-auctex/
 [25]: https://github.com/greghendershott/racket-mode
-[26]: https://github.com/iquiw/company-cabal
 [27]: https://github.com/emacs-ess/ESS
 [29]: https://github.com/vspinu/company-math
 [30]: https://github.com/iquiw/company-restclient
