@@ -1,6 +1,6 @@
 # Complete common or cycle on Tab and Backtab
 
-NOTE: This will be the default in the next release.
+**NOTE:** This will be the default in the next release.
 
 The <kbd>TAB</kbd> key often does either of these functions. And here's how to make it do both:
 
