@@ -1,15 +1,6 @@
-# Remap company's select next/previous candidate
-The upcoming version of `company-mode` will be using <kbd>C-n</kbd> and <kbd>C-p</kbd> to switch between completions. If you are using the last release, you can do it in your local configuration as well:
-
-```el
-(with-eval-after-load 'company
-  (define-key company-active-map (kbd "M-n") nil)
-  (define-key company-active-map (kbd "M-p") nil)
-  (define-key company-active-map (kbd "C-n") #'company-select-next)
-  (define-key company-active-map (kbd "C-p") #'company-select-previous))
-```
-
 # Complete common or cycle on Tab and Backtab
+
+NOTE: This will be the default in the next release.
 
 The <kbd>TAB</kbd> key often does either of these functions. And here's how to make it do both:
 
