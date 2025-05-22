@@ -35,6 +35,10 @@ For more details, see [guidelines for third-party backends developers](https://g
 * [company-distel][31]
 * [company-erlang][39]
 
+#### Commits and topics in forge projects
+
+* [company-forge][51] 
+
 #### HTTP
 
 * [company-restclient][30]
@@ -150,3 +154,4 @@ For more details, see [guidelines for third-party backends developers](https://g
 [48]: https://github.com/johannes-mueller/company-wordfreq.el
 [49]: https://github.com/joaotavora/eglot
 [50]: https://github.com/Alexander-Miller/company-shell
+[51]: https://github.com/pkryger/company-forge.el
